@@ -1,3 +1,5 @@
+## Ai gen, no good dont use, I had diff idea
+
 check_5pts() {
   local dev="$1"
   if [[ -z "$dev" || ! -b "$dev" ]]; then
